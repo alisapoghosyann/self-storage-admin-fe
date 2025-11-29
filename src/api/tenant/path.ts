@@ -1,0 +1,9 @@
+export const PATH_TENANT = 'tenant';
+export const PATH_TENANT_CREATE = PATH_TENANT + '/create';
+export const PATH_TENANT_CHANGE = PATH_TENANT + '/change';
+export const PATH_CONTACT_CREATE = PATH_TENANT + '/contacts';
+export const PATH_TENANT_VERIFY = PATH_TENANT + '/verify';
+export const PATH_TENANT_SENDURL = PATH_TENANT + '/sendUrl';
+export const PATH_TENANT_GET_URL = PATH_TENANT + '/documentData';
+export const PATH_TENANT_GET_DOCUMENT_URL = PATH_TENANT + '/getSignUrl';
+export const PATH_TENANT_SEND_DOCUMENT_URL = PATH_TENANT + '/sendSignUrl';

@@ -1,0 +1,10 @@
+export const PATH_RENTAL = 'rental';
+export const PATH_RENTAL_FULL = PATH_RENTAL + '/full';
+export const PATH_RENTAL_MERCHANDISE = PATH_RENTAL + '/merchandise';
+export const PATH_RENTAL_VEHICLE = PATH_RENTAL + '/vehicles';
+export const PATH_RENTAL_FILTERED = PATH_RENTAL + '/filtered';
+export const PATH_RENTAL_TOTAL = PATH_RENTAL + '/total';
+export const PATH_RENTAL_INSURANCE = PATH_RENTAL + '/insurance';
+export const PATH_RENTAL_UNIT_PRICE = PATH_RENTAL + '/unitPrice';
+export const PATH_RENTAL_CHECKING = PATH_RENTAL + '/checkAvailability';
+export const PATH_RENTAL_INVOICES = PATH_RENTAL + '/invoices';
